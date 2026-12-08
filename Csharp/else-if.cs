@@ -24,3 +24,5 @@ public class Program
 		}
 	}
 }
+
+// tésté avec 12, -3, 20, 30
