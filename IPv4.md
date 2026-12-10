@@ -1,7 +1,7 @@
 # IPv4
 
 - 10/12/2026 début veille
-- jours d'activités : 1
+- jours d'activité : 1
 
 
 ## bases par cœur :
