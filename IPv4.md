@@ -116,8 +116,4 @@ Masque + bloc = 256
 | Préfixe pour N hôtes | plus petit n tel que 2ⁿ − 2 ≥ N, puis préfixe = 32 − n |
 
 
-## mon shema pour comprendre :
-
-<img width="4080" height="3060" alt="IMG_20261212_201413" src="https://github.com/user-attachments/assets/bfc02582-1336-432e-9223-160f4de6971d" />
-
 
