@@ -6,7 +6,7 @@
   - 11/12 
   - 12/12
   - 13/12
-
+  - 14/12
 ## bases par cœur :
  
 ## Puissances de 2
