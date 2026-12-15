@@ -6,7 +6,8 @@
   - 11/12 
   - 12/12
   - 13/12
-  - 14/12 note : l'octet du masque qui change : 100 % de la partie réseau, 256 - lui = bloc     ^2 = 128 – 64 – 32 – 16 – 8 – 4 – 2 – 1 
+  - 14/12 note : l'octet du masque qui change : 100 % de la partie réseau, 256 - lui = bloc     ^2 = 128 – 64 – 32 – 16 – 8 – 4 – 2 – 1
+  - 15/12
 ## bases par cœur :
  
 ## Puissances de 2
