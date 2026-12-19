@@ -1,7 +1,7 @@
 # IPv4
 
 - 10/12/2026 début veille
-- jours d'activité : 9
+- jours d'activité : 10
 
 - notes ;
   - 14/12 note : l'octet du masque qui change : 100 % de la partie réseau, 256 - lui = bloc     ^2 = 128 – 64 – 32 – 16 – 8 – 4 – 2 – 1
